@@ -1,4 +1,4 @@
-# UNET Semantic Segmentation on the Oxford-IIIT Pet Dataset
+# U-Net Semantic Segmentation on the Oxford-IIIT Pet Dataset
 
 This repository contains a PyTorch implementation of the U-Net architecture for binary semantic segmentation on the Oxford-IIIT Pet dataset. The objective is to segment pet regions from the background using a pixel-wise classification approach.
 
